@@ -1,0 +1,9 @@
+Chandan & Mansi | Static wedding invitation
+
+Extract the ZIP and upload its contents together, keeping index.html at the root of your hosting folder. Preserve filenames and capitalization. No build, database or server-side code is needed.
+
+For WhatsApp and social previews, replace all three occurrences of
+https://chandan-mansi-garden-7k4m.electsnipe32768.chatgpt.site/
+in index.html with your public HTTPS address, including the trailing slash and any subfolder. Keep cm-share.jpg beside index.html.
+
+The invitation uses index.html, reveal.css, celebration.js, reveal.js and details.js. Keep all images, music, fonts and licenses together. Google Maps requires internet access. Some browsers require a tap to begin music playback.

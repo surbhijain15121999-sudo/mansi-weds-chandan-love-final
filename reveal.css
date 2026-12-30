@@ -1,0 +1,30 @@
+#second{overflow:hidden;aspect-ratio:1024/1680}
+#actionStrip .hint{position:fixed;bottom:calc(34px + env(safe-area-inset-bottom));right:5vw;width:clamp(44px,12vw,64px);overflow:visible;filter:drop-shadow(0 1px 2px #fff6d5);z-index:2;pointer-events:none;animation:pointDown 1.35s ease-in-out infinite}
+.hint .finger{transform-origin:31.5px 51px;transition:transform .4s ease}
+.hint .pulse{opacity:0;transform-origin:31.5px 51px}
+#actionStrip .hint.docked{position:absolute;bottom:auto;top:19.78%;left:81%;right:auto;width:clamp(51px,14vw,82px);transform:translate(-49.22%,-79.69%);animation:none}
+.docked .finger{transform:rotate(45deg)}
+.docked .pulse{animation:tapRing 1.65s ease-out infinite}
+.docked .echo{animation-delay:.52s}
+@keyframes tapRing{0%{transform:scale(.42);opacity:1}100%{transform:scale(2.3);opacity:0}}
+@keyframes pointDown{50%{transform:translateY(10px)}}
+@media(prefers-reduced-motion:reduce){#actionStrip .hint,.docked .pulse{animation:none}.docked .pulse{opacity:1}.hint .finger{transition:none}}
+#actionStrip{position:relative}
+#detailsLink{inset:14.78% 13% 32.22%}
+#countdown{--gold:#c1760a;background:url(b0.png) center bottom/100% auto;text-align:center;color:#93291b;padding:3vw 0 1.9vw;font-family:"Times New Roman",serif}
+#countdown svg{display:block;width:32vw;margin:0 auto 2.3vw;stroke:var(--gold);fill:none}
+#countdown h2{font:400 10vw/1.33 LocalBickham,"Bickham Script Pro",GreatVibes,cursive;margin:0}
+#countdown time{display:block;color:var(--gold);font-size:3.8vw;letter-spacing:.13em;text-transform:uppercase;margin:1vw auto 5vw}
+#clock{display:flex;justify-content:center;gap:3vw}
+#clock div{box-sizing:border-box;position:relative;width:18.5vw;border:.25vw solid var(--gold);border-radius:9.25vw 9.25vw 1.6vw 1.6vw;background:#fff7e4aa;outline:.16vw solid var(--gold);outline-offset:.66vw;padding:3.2vw 0 2.6vw}
+#clock div:before{content:"✦";position:absolute;top:-2.2vw;left:0;right:0;color:var(--gold);font-size:3vw;text-shadow:0 0 3px ivory}
+#clock span{display:block;font-size:7.1vw;line-height:1.15;font-variant-numeric:tabular-nums}
+#clock small{display:block;color:var(--gold);font-size:2.45vw;letter-spacing:.06em;text-transform:uppercase;margin-top:.7vw}
+
+#clock[hidden]{display:none}
+#countdown>*{opacity:0}
+#actionStrip .hint:not(.ready){visibility:hidden;animation:none}
+@media(prefers-reduced-motion:no-preference){
+ #actionStrip .hint.ready:not(.docked){animation:hintPop .42s ease-out both,pointDown 1.35s .42s ease-in-out infinite}
+ @keyframes hintPop{0%{opacity:0;scale:.65}70%{opacity:1;scale:1.1}100%{opacity:1;scale:1}}
+}
